@@ -1,0 +1,34 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/iRdkNpCwjksSE32RuMy49e.git",
+    "expiration": "2026-08-20T21:54:26.499Z",
+    "token": "art_v2_x_123fad22d049345ec1fd1429879871a587d991ef?expires=1787262866",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "travel-editorial-magazine",
+  "path": "/home/ubuntu/travel-editorial-magazine",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "bXrC6RVQQMg8KdugW2DPHX",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "fHf9kbjZP4d3mXNu7nN4zm",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Malo Malo",
+    "OWNER_OPEN_ID": "gLdwcNsiBJgDaYw5cqjXsQ",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "e6cc4bfa-59e8-42bd-9dd0-36910e2e8d45",
+    "VITE_APP_ID": "iRdkNpCwjksSE32RuMy49e",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Atlas \u0026 Évasion",
+    "VITE_FRONTEND_FORGE_API_KEY": "ehTZmzkdTM5LdEYHrMXm8g",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
